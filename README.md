@@ -2,6 +2,8 @@
 
 ![Preview do Dashboard]({flows,data,assets}/image.png)
 
+🔗 **Acesse o dashboard online:** [macro-brasil.streamlit.app](https://macro-brasil.streamlit.app/)
+
 > Dashboard macroeconômico brasileiro ao vivo, combinando dados do **Banco Central do Brasil (SGS/BACEN)** com cotações de mercado via **Yahoo Finance**, orquestrado com **Prefect** e deployado gratuitamente no **Streamlit Cloud**.
 
 ---
