@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────
+# Painel Macro Brasil — Dependências
+# Compatível com Python 3.11+ e Streamlit Cloud
+# ─────────────────────────────────────────────
+
+# Dashboard
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# Dados macroeconômicos
+python-bcb>=0.3.0          # SGS / BACEN
+yfinance>=0.2.40           # Yahoo Finance
+
+# Orquestração
+prefect>=2.20.0            # Workflow / agendamento
+
+# Utilitários
+pandas>=2.2.0
+numpy>=1.26.0
+requests>=2.31.0
+python-dateutil>=2.9.0
